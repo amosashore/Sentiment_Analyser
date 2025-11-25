@@ -1,0 +1,73 @@
+body{
+    font-family: Arial, Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, rgba(102, 126, 234, 0.9) 0%, rgba(118, 75, 162, 0.9) 100%),
+                url('https://images.unsplash.com/photo-1557683316-973673baf926?w=1600&q=80');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+    text-align: center;
+    margin: 0;
+    padding-top: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container{
+    background: rgba(255, 255, 255, 0.95);
+    padding: 30px;
+    width: 400px;
+    margin: auto;
+    border-radius: 15px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(10px);
+}
+
+input[type="text"], input[type="password"]{
+    width: 90%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+input[type="submit"]{
+    padding: 10px 20px;
+    background-color: aquamarine;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.result{
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 5px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.positive{
+    color: green;
+    background-color: #d4edda;
+}
+
+.negative{
+    color: red;
+    background-color: #f8d7da;
+}
+
+.neutral{
+    color: #856404;
+    background-color: #fff3cd;
+}
+
+.confidence{
+    margin-top: 10px;
+    padding: 10px;
+    font-size: 14px;
+    color: #555;
+    background-color: #e9ecef;
+    border-radius: 5px;
+}

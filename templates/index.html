@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sentiment Analyzer</title> 
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Sentiment Analyzer</h1>
+        <form action="/" method="post">
+            <input type="text" name="text" placeholder="Enter your text here" value="{{ user_text }}" required>
+            <input type="submit" value="Analyze Sentiment">
+        </form>
+        {% if sentiment %}
+            <div class="result">
+                {% if sentiment == 'Positive' %}
+                    <p class="positive">😊 Sentiment: {{ sentiment }}</p>
+                {% elif sentiment == 'Negative' %}
+                    <p class="negative">😞 Sentiment: {{ sentiment }}</p>
+                {% else %}
+                    <p class="neutral">😐 Sentiment: {{ sentiment }}</p>
+                {% endif %}
+                {% if confidence > 0 %}
+                    <p class="confidence">Confidence: {{ confidence }}%</p>
+                {% endif %}
+            </div>
+        {% endif %}
+    </div>
+</body>
+</html>
+    
